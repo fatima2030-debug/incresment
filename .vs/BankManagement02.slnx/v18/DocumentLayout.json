@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|c:\\users\\teemah\\source\\repos\\bankmanagement02\\bankmanagement02\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|solutionrelative:bankmanagement02\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|c:\\users\\teemah\\source\\repos\\bankmanagement02\\bankmanagement02\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|solutionrelative:bankmanagement02\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|c:\\users\\teemah\\source\\repos\\bankmanagement02\\bankmanagement02\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|solutionrelative:bankmanagement02\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|c:\\users\\teemah\\source\\repos\\bankmanagement02\\bankmanagement02\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|solutionrelative:bankmanagement02\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|c:\\users\\teemah\\source\\repos\\bankmanagement02\\bankmanagement02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|solutionrelative:bankmanagement02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|c:\\users\\teemah\\source\\repos\\bankmanagement02\\bankmanagement02\\bankmanagement02.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|solutionrelative:bankmanagement02\\bankmanagement02.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|c:\\users\\teemah\\source\\repos\\bankmanagement02\\bankmanagement02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79C22982-2F0D-4D71-A358-AEA7E77E30D8}|BankManagement02\\BankManagement02.csproj|solutionrelative:bankmanagement02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\Customer.cs",
+              "RelativeDocumentMoniker": "BankManagement02\\Customer.cs",
+              "ToolTip": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\Customer.cs",
+              "RelativeToolTip": "BankManagement02\\Customer.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T19:33:39.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Customer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\Customer.cs",
+              "RelativeDocumentMoniker": "BankManagement02\\Customer.cs",
+              "ToolTip": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\Customer.cs [Design]",
+              "RelativeToolTip": "BankManagement02\\Customer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T19:25:37.754Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Main.cs",
+              "DocumentMoniker": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\Main.cs",
+              "RelativeDocumentMoniker": "BankManagement02\\Main.cs",
+              "ToolTip": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\Main.cs",
+              "RelativeToolTip": "BankManagement02\\Main.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T14:25:25.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\Main.cs",
+              "RelativeDocumentMoniker": "BankManagement02\\Main.cs",
+              "ToolTip": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\Main.cs [Design]",
+              "RelativeToolTip": "BankManagement02\\Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T14:24:58.791Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\Form1.cs",
+              "RelativeDocumentMoniker": "BankManagement02\\Form1.cs",
+              "ToolTip": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\Form1.cs",
+              "RelativeToolTip": "BankManagement02\\Form1.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwB8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T10:31:10.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BankManagement02",
+              "DocumentMoniker": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\BankManagement02.csproj",
+              "RelativeDocumentMoniker": "BankManagement02\\BankManagement02.csproj",
+              "ToolTip": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\BankManagement02.csproj",
+              "RelativeToolTip": "BankManagement02\\BankManagement02.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-09T12:04:34.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\Form1.cs",
+              "RelativeDocumentMoniker": "BankManagement02\\Form1.cs",
+              "ToolTip": "C:\\Users\\TEEMAH\\source\\repos\\BankManagement02\\BankManagement02\\Form1.cs [Design]",
+              "RelativeToolTip": "BankManagement02\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T10:08:54.601Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
